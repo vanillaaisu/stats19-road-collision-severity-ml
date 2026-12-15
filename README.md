@@ -46,9 +46,11 @@ This project analyses road collision severity in Great Britain using the Departm
 
 ### Google Colab
 
-1. Open `notebooks/MukulSharma_23133534_AIML.ipynb` in Google Colab using **File → Open notebook → GitHub**.
-2. Ensure the 2025 collision CSV is available in the Colab runtime. The notebook provides a file-upload option if the dataset cannot be found.
-3. Select **Runtime → Run all** and execute the notebook from beginning to end.
+1. Open notebooks/MukulSharma_23133534_AIML.ipynb in Google Colab.
+
+2. Download dft-road-casualty-statistics-collision-2025.csv from the repository's data/ folder on GitHub.
+
+3. Run the notebook from the Run all Option. When prompted by the data-loading cell, upload the downloaded CSV file and let rest of the cells run. 
 
 ### Running Locally
 
